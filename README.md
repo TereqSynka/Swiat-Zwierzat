@@ -1,36 +1,16 @@
-Świat Zwierząt - Blog
+# React + Vite
 
-Linki do projektu
-Strona: https://tereqsynka.github.io/Swiat-Zwierzat/
-Repozytorium kodu: https://github.com/TereqSynka/Swiat-Zwierzat.git
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-O projekcie:
+Currently, two official plugins are available:
 
-Świat Zwierząt to nowoczesny, w pełni responsywny portal blogowy poświęcony różnorodnym gatunkom zwierząt domowych i egzotycznych (psy, koty, gryzonie, gady, ptaki).
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-Kluczowe moduły strony:
--Sekcja Hero: Baner powitalny z płynnym przyciskiem akcji kierującym do eksploracji portalu.
--O nas: Krótkie wprowadzenie do portalu
--Interaktywny Katalog Gatunków: Dynamiczna siatka kart przedstawiająca poszczególne zwierzęta wraz ze szczegółowymi parametrami (średnia waga, wzrost, cechy charakterystyczne). Sekcja umożliwia filtrowanie według -kategorii 
--Slider Zdjęć: Płynny, interaktywny slider prezentujący fotografie zwierząt z możliwością nawigacji przyciskami.
--Ciekawostki: Sekcja z ciekawostkami
--Kontakt w Stopce
+## React Compiler
 
-Wykorzystane technologie i rozwiązania
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-1. HTML
-Semantyczna struktura dokumentu (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`).
-Zastosowanie dobrych praktyk dostępności (dostępne etykiety `aria-label`, odpowiednie opisy alternatywne `alt` dla obrazów).
-Dbałość o strukturę nagłówków (`<h1>`-`<h3>`)
+## Expanding the Oxlint configuration
 
-2. CSS
-Struktura i układy: Wykorzystanie modułów CSS Grid (dla kart zwierząt) oraz Flexbox (dla nawigacji i układu elementów).
-Responsywność (RWD): Zastosowanie reguł `@media` dopasowujących wygląd strony do urządzeń mobilny i ekranów stacjonarnych.
-Stylizacja i Zmienne CSS: Spójna paleta kolorystyczna oparta na zmiennych CSS (`:root`)
-
-3. JavaScript (Vanilla JS)
-Filtrowanie kategorii: Logika odpowiedzialna za pokazywanie/ukrywanie kart zwierząt w zależności od wybranego filtru.
-Interaktywny Slider: Obsługa przejść slajdów, automatycznego lub manualnego przełączania zdjęć.
-Efekty Interaktywne: Płynne przewijanie do sekcji (`smooth scroll`) oraz efekty wizualne przy interakcji użytkownika.
-
-
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
