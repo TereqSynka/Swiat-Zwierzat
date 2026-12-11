@@ -1,16 +1,53 @@
-# React + Vite
+# Świat Zwierząt - Encyklopedia i Blog
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Strona internetowa o zwierzętach domowych, przepisana z czystego HTML/CSS/JavaScript
+na **React**, z automatycznym budowaniem i wdrażaniem przez **GitHub Actions** na **GitHub Pages**.
 
-Currently, two official plugins are available:
+## Opis projektu
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Portal przedstawia popularne gatunki zwierząt (psy, koty, chomiki, żółwie, ptaki).
+Każdy gatunek ma kartę z opisem cech, wagi i wzrostu. Strona zawiera sekcję powitalną
+ze zmieniającym się tłem, slider zdjęć, ciekawostki oraz stopkę z kontaktem.
 
-## React Compiler
+Funkcjonalności:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- filtrowanie gatunków po kategorii (`useState`),
+- wyszukiwarka gatunków łączona z filtrem (`useState`) - nowa funkcjonalność,
+- menu mobilne z rozwijaniem (`useState`),
+- slider zdjęć z automatyczną zmianą i przyciskami (`useState`, `useEffect`),
+- animacja pojawiania się sekcji (własny hook `useReveal`),
+- responsywny układ dla komputerów i telefonów.
 
-## Expanding the Oxlint configuration
+## Wykorzystane technologie
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React i JSX
+- JavaScript
+- HTML5 i CSS3
+- Node.js i npm
+- Vite
+- Git i GitHub
+- GitHub Actions
+- GitHub Pages
+
+## Uruchomienie lokalnie
+
+Wymagany jest Node.js (wersja LTS) i npm.
+
+
+git clone https://github.com/TereqSynka/Swiat-Zwierzat.git
+cd Swiat-Zwierzat
+npm install
+npm run dev
+
+
+Strona będzie dostępna pod adresem `http://localhost:5173/Swiat-Zwierzat/`
+(adres zawiera nazwę repozytorium, bo w `vite.config.js` ustawiono `base`).
+
+Budowanie wersji produkcyjnej:
+
+npm run build
+
+## Linki
+
+- Repozytorium: https://github.com/TereqSynka/Swiat-Zwierzat
+- Opublikowana strona: https://tereqsynka.github.io/Swiat-Zwierzat/
